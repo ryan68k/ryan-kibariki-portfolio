@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <main className="wrap" style={{minHeight:'100vh',display:'grid',alignContent:'center',gap:'20px'}}><p className="eyebrow">SYSTEM / ERROR 404</p><h1 style={{fontSize:'clamp(3rem,10vw,7rem)'}}>Connection lost.</h1><p>The page you requested couldn't be found.</p><Link className="button primary" style={{width:'fit-content'}} href="/">Return to command center</Link></main>}
